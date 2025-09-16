@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pokémon Data</title>
+    <script src="pokeapi.js"></script>
+    <link rel="stylesheet" href="pokeapi.css">
+</head>
+<body class="background-img">
+    <section id="search-view">
+        <header>
+            <img src="images/pokemon_logo.png" alt="Pokémon Logo">
+        </header>
+        <main>
+            <input type="text" id="pokemon-input">
+            <button id="search-for">Search</button>
+        </main>
+        <footer>
+            <p>Credit for Images:</p>
+            <ul>
+                <li><a href="https://www.deviantart.com/elbarnzo/gallery/51535412/pokemon-energy-wallpapers">elbarnzo</a></li>
+                <li><a href="https://www.deviantart.com/0trinima0/art/Pokemon-Wallpaper-Poke-Ball-Theme-791084688">0Trinima0</a></li>
+                <li><a href="https://dribbble.com/shots/670871-Pokeball-Wallpaper#">Jesse James Posick</a></li>
+            </ul>
+            <p>Credit for API:</p>
+            <ul>
+                <li><a href="https://pokeapi.co/">PokéApi</a></li>
+            </ul>
+        </footer>
+    </section>
+    <section id="pokemon-view" class="hidden">
+        <header id="main-info">
+            <div class="container">
+                <div id="picture" class="info-block">
+                    <img src="" alt="placeholder" id="sprite">
+                </div>
+                <div class="info-block">
+                    <div class="label">Name: </div>
+                    <div id="name" class="content"></div>
+                </div>
+                <div class="info-block"> 
+                    <div class="label">National Dex#: </div>
+                    <div id="dex-num" class="content"></div>
+                </div>
+                <div class="info-block">
+                    <div class="label">Type: </div>
+                    <div id="type" class="content"></div>
+                </div> 
+                <div class="info-block">
+                    <div class="label">Height: </div>
+                    <div id="height" class="content"></div>
+                </div>
+                <div class="info-block">
+                    <div class="label">Weight: </div>
+                    <div id="weight" class="content"></div>
+                </div>
+                <div class="info-block last-block">
+                    <div class="label">Abilities:</div>
+                    <div class="content">
+                        <ul id="abilities"></ul>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div id="base-stats">
+            <div class="stat-container">
+                <div id="hp-label"></div>
+                <div id="attack-label"></div>
+                <div id="defense-label"></div>
+                <div id="spattack-label"></div>
+                <div id="spdefense-label"></div>
+                <div id="speed-label"></div>
+                <div id="stat-total"></div>
+                <div>
+                    <p id="hp-graph"></p>
+                </div>
+                <div>
+                    <p id="attack-graph"></p>
+                </div>
+                <div>
+                    <p id="defense-graph"></p>
+                </div>
+                <div>
+                    <p id="spattack-graph"></p>
+                </div>
+                <div>
+                    <p id="spdefense-graph"></p>
+                </div>
+                <div>
+                    <p id="speed-graph"></p>
+                </div>
+                <div></div>
+            </div>
+        </div>
+        <footer id="button">
+            <button id="to-search">Go Back</button>
+        </footer>
+    </section>
+    
+</body>
+</html>

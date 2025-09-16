@@ -1,0 +1,152 @@
+body {
+    font-family:'Segoe UI', Tahoma, Verdana, sans-serif;
+    
+}
+
+.background-img {
+    position: relative;
+    background-image: url("images/search_background.png");
+    background-repeat:no-repeat;
+    background-size:100% 100vh;
+
+}
+
+#search-view > header > img {
+    height: 20vw;
+    width: 45vw;
+}
+
+#search-view > header {
+    display: flex;
+    justify-content: center;
+}
+
+#search-view > main {
+    display: flex;
+    justify-content: center;
+}
+
+#search-view > footer {
+    margin-top: 30vh;
+}
+
+#pokemon-input {
+    margin: 10px;
+    height: 20px;
+}
+
+#pokemon-view > header {
+    margin-bottom: 20px;
+}
+
+#pokemon-view > footer {
+    margin: 5px;
+}
+
+ul {
+    list-style: none;
+}
+
+#type {
+    display: flex;
+}
+
+#type > p {
+    margin: 5px;
+    padding: 2px 8px 2px 8px;
+    border-radius: 5px;
+    color: #fff;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans', Arial, sans-serif;
+    text-shadow: 1px 1px 2px rgba(0,0,0,.7);
+    border: 1px solid rgba(0,0,0,.2);
+    text-transform: uppercase;
+    font-size: .75em;
+}
+
+#abilities {
+    padding-left: 0;
+    margin-top: 0;
+}
+
+#picture > img {
+    width: 20vw;
+    height: 20vw;
+    border-radius: 8px;
+    border: 4px solid black;
+    background-color: white;
+}
+
+.hidden {
+    display: none;
+}
+
+.label {
+    width: 50%;
+    text-align: right;
+    color: rgb(171, 165, 165);
+}
+
+.content {
+    margin-left: .25em;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: repeat(5, auto) 1fr;
+    width: 80%;
+}
+
+.info-block {
+    padding: 1px;
+    font-size: 1.5em;
+    border: 1px solid #333;
+    display: flex;
+    background-color: white;
+    
+}
+
+.last-block {
+    height: fit-content;
+}
+
+#picture {
+    grid-row: span 6;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    background-image: url("images/pokeball_wallpaper.png");
+    background-size: cover;
+    background-position: center;
+}
+
+#main-info, #base-stats, #button {
+    display: flex;
+    justify-content: center;
+}
+
+.stat-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: repeat(7,auto);
+    grid-auto-flow: column;
+    background-color: white;
+    
+
+}
+
+.stat-container > div {
+    text-align: right;
+    height:auto;
+    border: 1px solid black;
+}
+
+.stat-container > div > p {
+    height: 20px;
+    margin: 5px;
+    border-radius: 7px; 
+}
+
+
+
